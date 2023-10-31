@@ -1,3 +1,3 @@
 # Program Documentation
 
-* Program Structure
+* [Program Structure](https://github.com/ChristopherMaurer/OFXtoDB/wiki/Program-Structure)
