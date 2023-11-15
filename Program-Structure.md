@@ -1,3 +1,4 @@
 # Program Structure
-![Program Structure](https://github.com/ChristopherMaurer/OFXtoDB/assets/142697362/7554cfb0-276d-4d35-bdbb-40882ad28d2a)
+![Program Structure](https://github.com/ChristopherMaurer/OFXtoDB/assets/142697362/4e1d573c-33ca-4551-8c4a-09656be12ca6)
+
 
